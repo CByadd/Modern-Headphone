@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "framer": "^2.4.1",
+    "split-type": "^0.3.4"
+  }
+}

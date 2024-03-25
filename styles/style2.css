@@ -1,0 +1,136 @@
+.pricing{
+font-size: 80px;
+margin-bottom: 30px;
+}
+
+.basic{
+    height: 90%;
+    width: 70px;
+    background-color: brown;
+    margin: 20px;
+  margin-top: 20px;
+  border: 2px solid black;
+
+    flex: 1;
+    flex-direction: column;
+    border-radius: 15px;
+}
+
+.bene{
+    font-size: 20px;
+    margin: 5px;
+    margin-top: 15px;
+    
+}
+
+.per{
+    font-size: 10px;
+    margin-bottom: 80px;
+}
+
+.out{
+    margin: 20px;
+}
+
+.lis{
+    margin-top: 40px;
+}
+
+
+
+
+.vip{
+    height: 90%;
+    width: 70px;
+    background-color: brown;
+    margin: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+
+    flex: 1;
+    flex-direction: column;
+    border: 2px solid black;
+}
+
+
+.premium{
+    height: 90%;
+    width: 70px;
+    background-color: brown;
+    margin: 20px;
+  margin-top: 20px;
+  border-radius: 15px;
+    flex: 1;
+    border: 2px solid black;
+
+    flex-direction: column;
+}
+
+
+.foto{
+    color: white;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    text-align: center;
+    position: absolute;
+    background: rgb(0, 0, 0);
+    height: 30px;
+    
+}
+
+.imgb{
+    height: 100%;
+    width: 100%;
+    border: 5px black;
+    background: transparent;
+    overflow: hidden;
+  
+}
+
+.c1{
+    height: 100vh;
+    width: 100%;
+    background: hotpink;
+}
+.c2{
+    height: 100vh;
+    width: 100%;
+ 
+ 
+    background: rgb(0, 255, 21);
+}
+
+.main{
+    margin: 0;
+}
+
+canvas{
+    max-width: 100vw;
+    max-height: 100vh;
+    
+ background: transparent;
+    
+}
+
+
+#home{
+    min-height: 100vh;
+    background: transparent;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+#main2{
+    width: 100%;
+    overflow-x: hidden;
+
+
+}
+
+/* .space{
+    height: 100px;
+    width: 100%;
+} */

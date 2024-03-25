@@ -1,0 +1,45 @@
+[
+    {
+      "profilePic": "https://rukminim2.flixcart.com/image/850/1000/xif0q/headphone/5/g/7/-original-imagqhswqrx7sn3w.jpeg?q=20&crop=false",
+      "name": "Product 1",
+      "specs": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Numquam aperiam amet expedita veritatis nemo optio quibusdam dolor, ",
+      "price": "$100"
+    },
+    {
+      "profilePic": "https://m.media-amazon.com/images/I/510+wjzq-vL._AC_UF1000,1000_QL80_.jpg",
+      "name": "Product 2",
+      "specs": "Specification 2",
+      "price": "$200"
+    },
+    {
+      "profilePic": "https://media-ik.croma.com/prod/https://media.croma.com/image/upload/v1697021638/Croma%20Assets/Entertainment/Wireless%20Earbuds/Images/275377_0_qgjwsa.png?tr=w-600",
+      "name": "Product 2",
+      "specs": "Specification 2",
+      "price": "$200"
+    },
+    {
+      "profilePic": "https://www.boat-lifestyle.com/cdn/shop/products/c2386af9-4349-432f-8ba5-2b6aa06025c8_76178e65-cec1-436c-87e2-f834b18ffd42_600x.png?v=1658824214",
+      "name": "Product 2",
+      "specs": "Specification 2",
+      "price": "$200"
+    },
+    {
+      "profilePic": "https://cdn1.smartprix.com/rx-imU0RXKDE-w1200-h1200/mU0RXKDE.jpg",
+      "name": "Product 2",
+      "specs": "Specification 2",
+      "price": "$200"
+    },
+    {
+      "profilePic": "https://5.imimg.com/data5/SELLER/Default/2021/1/OX/AM/BM/99149733/boat-airdopes-311v2.jpg",
+      "name": "Product 2",
+      "specs": "Specification 2",
+      "price": "$200"
+    },
+    {
+      "profilePic": "https://www.boat-lifestyle.com/cdn/shop/products/177292c0-d3d8-4ee3-adfe-7c539f030252_288x.png?v=1625046016",
+      "name": "Product 2",
+      "specs": "Specification 2",
+      "price": "$200"
+    }
+  ]
+  
