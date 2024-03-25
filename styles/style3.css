@@ -125,3 +125,25 @@ background: rgb(255, 255, 255);
     clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
     line-height: 5.9rem;
 }
+
+.mobile{
+    display: none;
+}
+
+@media only screen and (max-width: 600px) {
+   .main{
+    display: none;
+   }
+   .mobile{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 50vh;
+    width: 100vw;
+   }
+
+   .foot{
+    display: none;
+   }
+  }
